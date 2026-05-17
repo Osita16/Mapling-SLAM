@@ -1,0 +1,3 @@
+[console_scripts]
+move_robot = mapling_controller.move_robot:main
+
